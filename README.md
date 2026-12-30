@@ -7,6 +7,7 @@
 📍 Istanbul, Turkey
 
 [![GitHub](https://img.shields.io/badge/GitHub-Hogirtsmn-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hogirtsmn)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hog%C4%B1r%20Tasman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hog%C4%B1r-tasman-6b3b17325)
 [![Email](https://img.shields.io/badge/Email-hogirtsmn4734%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hogirtsmn4734@gmail.com)
 
 </div>
@@ -64,4 +65,4 @@
 
 ### 📫 Connect
 
-Feel free to reach out for collaboration, project ideas, or technical discussions at **[hogirtsmn4734@gmail.com](mailto:hogirtsmn4734@gmail.com)**.
+Feel free to reach out for collaboration, project ideas, or technical discussions via **[LinkedIn](https://www.linkedin.com/in/hog%C4%B1r-tasman-6b3b17325)** or **[hogirtsmn4734@gmail.com](mailto:hogirtsmn4734@gmail.com)**.
